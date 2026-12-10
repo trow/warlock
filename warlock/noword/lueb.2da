@@ -1,0 +1,23 @@
+2DA V1.0
+*
+           ABILITY    ICON       STRREF     MIN_LEV    MAX_LEVEL  NUM_ALLOWED PREREQUISITE EXCLUDED_BY 
+1          AP_EBUP26  *          *          1          99         1           *            AP_EBUP31   
+2          AP_EBUP31  *          *          1          99         1           *            AP_EBUP26   
+3          AP_EBUP24  *          *          1          99         1           AP_EBUP26    AP_EBUP25   
+4          AP_EBUP25  *          *          1          99         1           AP_EBUP26    AP_EBUP24   
+5          AP_EBUP37  *          *          1          99         1           AP_EBUP31    AP_EBUP32   
+6          AP_EBUP32  *          *          1          99         1           AP_EBUP31    AP_EBUP37   
+7          AP_SPEU012 *          *          1          99         20          AP_EBUP24    *           
+8          AP_EBUP08  *          *          1          99         10          *            *           
+9          AP_EBUP27  *          *          1          99         6           AP_EBUP25    *           
+10         AP_EBUP19  *          *          1          99         10          AP_EBUP25    *           
+11         AP_SPEU021 *          *          1          99         12          AP_EBUP25    *           
+12         AP_EBUP01  *          *          1          99         10          AP_EBUP37    *           
+13         GA_EBUP02  *          *          1          99         10          AP_EBUP37    *           
+14         GA_EBUP03  *          *          1          99         10          AP_EBUP37    *           
+15         AP_EBUP04  *          *          1          99         1           AP_EBUP37    *           
+16         GA_EBUP33  *          *          1          99         10          AP_EBUP32    *           
+17         GA_EBUP34  *          *          1          99         10          AP_EBUP32    *           
+18         GA_EBUP35  *          *          1          99         10          AP_EBUP32    *           
+19         GA_EBUP36  *          *          1          99         10          AP_EBUP32    *           
+20         AP_EBUP08  *          *          1          99         10          AP_EBUP32    *           
