@@ -5,6 +5,10 @@ LANGUAGE ~Chinese(Simplified)~ ~chs~ ~warlock\chs\setup.tra~
 
 BEGIN @01 // warlock Kit 
 
+ACTION_IF GAME_IS ~bgee bg2ee eet~ OR FILE_EXISTS_IN_GAME BD1000.are THEN BEGIN
+
+	INCLUDE ~warlock/lib/fl#add_kit_ee.tpa~
+
 ADD_KIT ~warlock~ 
 ~warlock             0 0 1 0 0 0 0 0~
 ~warlock 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 1 1 0 0 1 1 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0~
@@ -23,11 +27,19 @@ ADD_KIT ~warlock~
  SAY @03
  SAY @04
 
+	LAF fl#add_kit_ee
+	  STR_VAR
+	    kit_name = warlock
+
+	END
+
+END
+
 COPY ~warlock\noword~ ~override~ 
 
-////////////////////Ğ°Êõ///////////////////////////
+////////////////////é‚ªæœ¯///////////////////////////
 
-//////Ä§Ñæ/////
+//////é­”ç„°/////
 
 COPY ~warlock\warlock\spineb1.spl~ ~override\spineb1.spl~
   SAY NAME1 @05
@@ -36,7 +48,7 @@ COPY ~warlock\warlock\spineb1.spl~ ~override\spineb1.spl~
   SAY DESC @05
 
 
-/////Ï¨ÃğÄ§Ñæ////
+/////ç†„ç­é­”ç„°////
 
 COPY ~warlock\warlock\spineb0.spl~ ~override\spineb0.spl~
   SAY NAME1 @06
@@ -44,7 +56,7 @@ COPY ~warlock\warlock\spineb0.spl~ ~override\spineb0.spl~
   SAY UNIDENTIFIED_DESC @06
   SAY DESC @06
 
-/////////Ğ°Êõ//////
+/////////é‚ªæœ¯//////
 
 COPY ~warlock\warlock\eb101.spl~ ~override\eb101.spl~
   SAY NAME1 @07
@@ -286,7 +298,7 @@ COPY ~warlock\warlock\eb707.spl~ ~override\eb707.spl~
   SAY UNIDENTIFIED_DESC @84
   SAY DESC @84
 
-////////////////¾íÖá·¨ÊõÁĞ±íÄÚÈİ£º»ñµÃĞ°Êõ/////////////////
+////////////////å·è½´æ³•æœ¯åˆ—è¡¨å†…å®¹ï¼šè·å¾—é‚ªæœ¯/////////////////
 
 
 COPY ~warlock\warlock\ebg101.spl~ ~override\ebg101.spl~
@@ -516,7 +528,7 @@ COPY ~warlock\warlock\ebg707.spl~ ~override\ebg707.spl~
   SAY UNIDENTIFIED_DESC @84
   SAY DESC @84
 
-//////////////////////////»ñµÃ¾íÖá//////////////////////////////
+//////////////////////////è·å¾—å·è½´//////////////////////////////
 
 
 COPY ~warlock\warlock\ebgs1.spl~ ~override\ebgs1.spl~
@@ -561,7 +573,7 @@ COPY ~warlock\warlock\ebgs7.spl~ ~override\ebgs7.spl~
   SAY UNIDENTIFIED_DESC @134
   SAY DESC @134
 
-///////////////////¾íÖá×çÖä///////////////////
+///////////////////å·è½´è¯…å’’///////////////////
 
 COPY ~warlock\warlock\ebsc0.spl~ ~override\ebsc0.spl~
   SAY NAME1 @86
@@ -569,7 +581,7 @@ COPY ~warlock\warlock\ebsc0.spl~ ~override\ebsc0.spl~
   SAY UNIDENTIFIED_DESC @86
   SAY DESC @86
 
-///////////////////¸ß½×¼¼ÄÜ/////////////////
+///////////////////é«˜é˜¶æŠ€èƒ½/////////////////
 
 COPY ~warlock\warlock\ebup01.spl~ ~override\ebup01.spl~
   SAY NAME1 @87
@@ -631,7 +643,7 @@ COPY ~warlock\warlock\ebup08.spl~ ~override\ebup08.spl~
   SAY UNIDENTIFIED_DESC @121
   SAY DESC @121
 
-//////////////////////ÉúÎï»ğÇ½//////////////////////////////
+//////////////////////ç”Ÿç‰©ç«å¢™//////////////////////////////
 
 
 
@@ -641,7 +653,7 @@ COPY ~warlock\warlock\eb504.cre~ ~override\eb504.cre~
   SAY UNIDENTIFIED_DESC @105
   SAY DESC @105
 
-///////////////////////¾íÖá/////////////////////////////////
+///////////////////////å·è½´/////////////////////////////////
 
 COPY ~warlock\warlock\ebsc1.itm~ ~override\ebsc1.itm~
   SAY NAME1 @106
@@ -685,7 +697,7 @@ COPY ~warlock\warlock\ebsc7.itm~ ~override\ebsc7.itm~
   SAY UNIDENTIFIED_DESC @119
   SAY DESC @119
 
-///////////////////////////Ä§ÑæËÜĞÎ/////////////////////////////////
+///////////////////////////é­”ç„°å¡‘å½¢/////////////////////////////////
 
 COPY ~warlock\warlock\ebspear.itm~ ~override\ebspear.itm~
   SAY NAME1 @122
@@ -717,7 +729,7 @@ COPY ~warlock\warlock\eb.itm~ ~override\eb.itm~
   SAY UNIDENTIFIED_DESC @126
   SAY DESC @126
 
-///////////////////////Ä§¹íÖ®ÑÛ////////////
+///////////////////////é­”é¬¼ä¹‹çœ¼////////////
 COPY ~warlock\warlock\ebeye.cre~ ~override\ebeye.cre~
   SAY NAME1 @127
   SAY NAME2 @127
@@ -726,7 +738,7 @@ COPY ~warlock\warlock\ebeyea.cre~ ~override\ebeyea.cre~
   SAY NAME1 @128
   SAY NAME2 @128
 
-////////////////Ê¬ĞĞÊõÕÙ»½Îï///////
+////////////////å°¸è¡Œæœ¯å¬å”¤ç‰©///////
 
 COPY ~warlock\warlock\eb403a.cre~ ~override\eb403a.cre~
   SAY NAME1 @135
@@ -741,8 +753,8 @@ COPY ~warlock\warlock\eb403c.cre~ ~override\eb403c.cre~
   SAY NAME2 @137
 
 
-////////0604ĞÂÔö///
-/////Ğ°Êõ//////
+////////0604æ–°å¢///
+/////é‚ªæœ¯//////
 
 COPY ~warlock\warlock\eb306.spl~ ~override\eb306.spl~
   SAY NAME1 @138
@@ -792,7 +804,7 @@ COPY ~warlock\warlock\eb708.cre~ ~override\eb708.cre~
   SAY NAME1 @150
   SAY NAME2 @150
 
-//////»ñµÃĞ°Êõ/////
+//////è·å¾—é‚ªæœ¯/////
 
 COPY ~warlock\warlock\ebg306.spl~ ~override\ebg306.spl~
   SAY NAME1 @138
@@ -826,8 +838,8 @@ COPY ~warlock\warlock\ebg708.spl~ ~override\ebg708.spl~
   SAY UNIDENTIFIED_DESC @149
   SAY DESC @149
 
-////////////090607ĞÂÔö////
-/////¸ß½×¼¼ÄÜ///
+////////////090607æ–°å¢////
+/////é«˜é˜¶æŠ€èƒ½///
 
 COPY ~warlock\warlock\ebup09.spl~ ~override\ebup09.spl~
   SAY NAME1 @151
@@ -945,13 +957,13 @@ COPY ~warlock\warlock\ebup23.cre~ ~override\ebup23.cre~
   SAY NAME1 @184
   SAY NAME2 @184
 
-/////////090608ĞÂÔö//³ÙÖÍ±êÖ¾//////
+/////////090608æ–°å¢//è¿Ÿæ»æ ‡å¿—//////
 
 COPY ~warlock\warlock\ebslow.cre~ ~override\ebslow.cre~
   SAY NAME1 @187
   SAY NAME2 @187
  
-////////090609ĞÂÔöĞ°Êõ///////
+////////090609æ–°å¢é‚ªæœ¯///////
 COPY ~warlock\warlock\eb709.spl~ ~override\eb709.spl~
   SAY NAME1 @189
   SAY NAME2 @189
@@ -964,7 +976,7 @@ COPY ~warlock\warlock\ebg709.spl~ ~override\ebg709.spl~
   SAY UNIDENTIFIED_DESC @190
   SAY DESC @190
 
-///////////////090616ĞÂÔö///////
+///////////////090616æ–°å¢///////
 
 COPY ~warlock\warlock\ebup26.spl~ ~override\ebup26.spl~
   SAY NAME1 @191
@@ -1148,7 +1160,7 @@ COPY ~warlock\warlock\ebup2112.itm~ ~override\ebup2112.itm~
   SAY DESC @220
 
 
-//////////////////////////////090621ĞÂÔö///////////////
+//////////////////////////////090621æ–°å¢///////////////
 
 COPY ~warlock\warlock\ebup32as.itm~ ~override\ebup32as.itm~
   SAY NAME1 @221
@@ -1265,14 +1277,12 @@ COPY ~warlock\warlock\ebup32f2.spl~ ~override\ebup32f2.spl~
   SAY UNIDENTIFIED_DESC @251
   SAY DESC @251
 
-//////////////////////////////090717ĞŞÕı//////////
+//////////////////////////////090717ä¿®æ­£//////////
 COPY ~warlock\warlock\ebup27.itm~ ~override\ebup27.itm~
   SAY NAME1 @252
   SAY NAME2 @252
   SAY UNIDENTIFIED_DESC @253
   SAY DESC @253
-
-
 
 ////////////////////////090806///////
 COPY ~warlock\warlock\speu012.spl~ ~override\speu012.spl~
@@ -1293,13 +1303,5 @@ COPY ~warlock\warlock\ebup21a.itm~ ~override\ebup21a.itm~
   SAY NAME2 @258
   SAY UNIDENTIFIED_DESC @259
   SAY DESC @259
-
-
-
-
-
-
-
-
 
 AT_INTERACTIVE_EXIT ~warlock\chs\readme.txt~
